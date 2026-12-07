@@ -1,21 +1,12 @@
 @import "tailwindcss";
 
-/* @theme {
-  --color-kage: #2563eb;
-  --color-kage-hover: #3b82f6;
-  --color-kage-light: #60a5fa;
-  --color-kage-tint: #93c5fd;
-} */
-
-
-
 @theme {
-  --color-kage: #2563eb;
-  --color-kage-hover: #3b82f6;
-  --color-kage-light: #60a5fa;
+  --color-kage: #0d4f3c;
+  --color-kage-hover: #136b52;
+  --color-kage-light: #229977;
+  --color-kage-tint: #45b897;
   --color-kage-amber: #fbbf24;
 }
-
 
 html {
   scroll-behavior: smooth;

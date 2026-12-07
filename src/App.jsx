@@ -6,6 +6,7 @@ import {
     ArrowRight,
     Send,
     MapPin,
+    Zap,
 } from "lucide-react";
 
 export default function App() {
@@ -47,7 +48,7 @@ export default function App() {
                     >
                         <div className="w-9 h-9">
                             <img
-                                src="/yellow_base.png"
+                                src="/solid.png"
                                 alt="Kagesite Logo"
                                 className="w-full h-full object-contain rounded-full p-0.5"
                             />
@@ -69,7 +70,13 @@ export default function App() {
                             href="#approach"
                             className="hover:text-kage-amber transition"
                         >
-                            How It Works
+                            Why Kagesite
+                        </a>
+                        <a
+                            href="#about"
+                            className="hover:text-kage-amber transition"
+                        >
+                            About
                         </a>
                     </nav>
 
@@ -78,20 +85,20 @@ export default function App() {
                         className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-kage hover:bg-kage-hover border border-kage-light/40 text-white font-bold text-sm transition"
                     >
                         <span>Start a Project</span>
-                        <ArrowRight className="w-4 h-4 text-blue-200" />
+                        <ArrowRight className="w-4 h-4 text-kage-tint" />
                     </a>
                 </div>
             </header>
 
             {/* Hero Section */}
             <section className="relative overflow-hidden border-b border-zinc-900">
-                <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(37,99,235,0.22),transparent_55%)]" />
+                <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(13,79,60,0.42),transparent_55%)]" />
                 <div
                     className="absolute inset-0 pointer-events-none opacity-35"
                     style={{
                         backgroundImage: `
-                            linear-gradient(to right, rgba(96, 165, 250, 0.14) 1px, transparent 1px),
-                            linear-gradient(to bottom, rgba(96, 165, 250, 0.14) 1px, transparent 1px)
+                            linear-gradient(to right, rgba(34, 153, 119, 0.16) 1px, transparent 1px),
+                            linear-gradient(to bottom, rgba(34, 153, 119, 0.16) 1px, transparent 1px)
                         `,
                         backgroundSize: "40px 40px",
                         maskImage:
@@ -104,23 +111,21 @@ export default function App() {
                     <div className="max-w-2xl">
                         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-kage-amber/10 border border-kage-amber/30 text-kage-amber text-xs font-semibold mb-6">
                             <MapPin className="w-3.5 h-3.5" />
-                            <span>
-                                Based in Orem, UT • Serving Utah County Trades
-                            </span>
+                            <span>Based in Orem, UT • Serving Utah Trades</span>
                         </div>
 
                         <h1 className="text-4xl sm:text-5xl font-extrabold tracking-tight text-white leading-tight mb-5">
-                            Fast Websites &amp; Field Software Built for{" "}
+                            Fast, No-Nonsense Websites Built for{" "}
                             <span className="text-kage-light">
                                 Local Contractors.
                             </span>
                         </h1>
 
                         <p className="text-lg text-zinc-300 leading-relaxed mb-8">
-                            We build high-converting, mobile-first websites and
-                            practical digital tools for concrete, excavation,
-                            fencing, and construction crews—without bloated
-                            agency retainers or tech headaches.
+                            We build clean, fast websites for local service
+                            businesses and trade crews. No monthly agency
+                            retainers, no long-term contracts, just a solid site
+                            that helps customers call you.
                         </p>
 
                         <div className="flex flex-col sm:flex-row gap-3.5">
@@ -129,7 +134,7 @@ export default function App() {
                                 className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-kage hover:bg-kage-hover border border-kage-light/40 text-white font-bold text-base shadow-lg shadow-kage/30 transition"
                             >
                                 <span>Get in Touch</span>
-                                <ArrowRight className="w-4 h-4 text-blue-200" />
+                                <ArrowRight className="w-4 h-4 text-kage-tint" />
                             </a>
                             <a
                                 href="#services"
@@ -158,16 +163,16 @@ export default function App() {
 
                 <div className="grid md:grid-cols-2 gap-6">
                     <div className="bg-zinc-900/70 border border-zinc-800 hover:border-kage-light/40 rounded-2xl p-6 transition">
-                        <div className="w-10 h-10 rounded-lg bg-kage/20 border border-kage-light/30 text-kage-light flex items-center justify-center mb-4">
+                        <div className="w-10 h-10 rounded-lg bg-kage/60 border border-kage-light/35 text-kage-tint flex items-center justify-center mb-4">
                             <Globe className="w-5 h-5" />
                         </div>
                         <h3 className="text-lg font-bold text-white mb-2">
                             Contractor Websites
                         </h3>
                         <p className="text-sm text-zinc-400 leading-relaxed">
-                            Clean, mobile-first sites showcasing your real
-                            project photos, Google reviews, and tap-to-call
-                            quote requests—built to load fast on any phone.
+                            Simple, clean, mobile-first sites showcasing your
+                            real project photos, Google reviews, and tap-to-call
+                            buttons. Built to load fast on any phone.
                         </p>
                     </div>
 
@@ -176,12 +181,12 @@ export default function App() {
                             <Smartphone className="w-5 h-5" />
                         </div>
                         <h3 className="text-lg font-bold text-white mb-2">
-                            Lead Capture &amp; Routing
+                            Simple Quote Forms &amp; Call Buttons
                         </h3>
                         <p className="text-sm text-zinc-400 leading-relaxed">
-                            Direct quote forms and automated follow-up workflows
-                            that send homeowner inquiries straight to your phone
-                            so you never lose a bid.
+                            Easy estimate forms and tap-to-call links that send
+                            homeowner inquiries straight to your email or phone
+                            so you never miss a lead.
                         </p>
                     </div>
                 </div>
@@ -201,11 +206,33 @@ export default function App() {
                             Built by Someone Who Knows Construction &amp; Code
                         </h2>
                         <p className="text-zinc-300 text-sm leading-relaxed">
-                            Most web agencies overcharge local tradesmen for
-                            slow templates and lock them into long contracts. We
-                            keep things transparent, fast, and grounded in how
-                            crews actually win work in Utah.
+                            Most web agencies have never stepped foot on a
+                            jobsite. With{" "}
+                            <span className="text-kage-amber font-semibold">
+                                5+ years in construction
+                            </span>
+                            , we know what hard work actually looks like—and we
+                            bring that same no-nonsense approach to your website
+                            so customers can find you and call without the
+                            headache.
                         </p>
+
+                        <div className="mt-6 flex flex-wrap gap-3">
+                            <div className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-zinc-950/90 border border-zinc-800 text-xs font-semibold text-zinc-200">
+                                <Zap className="w-3.5 h-3.5 text-kage-amber shrink-0" />
+                                <span className="text-kage-amber font-extrabold">
+                                    Flat-Rate
+                                </span>
+                                <span>No Retainers</span>
+                            </div>
+                            <div className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-zinc-950/90 border border-zinc-800 text-xs font-semibold text-zinc-200">
+                                <MapPin className="w-3.5 h-3.5 text-kage-amber shrink-0" />
+                                <span className="text-kage-amber font-extrabold">
+                                    Orem, UT
+                                </span>
+                                <span>Local Dev</span>
+                            </div>
+                        </div>
                     </div>
 
                     <div className="space-y-4">
@@ -229,6 +256,33 @@ export default function App() {
                 </div>
             </section>
 
+            {/* About Me Section */}
+            <section
+                id="about"
+                className="max-w-3xl mx-auto px-4 pt-16 sm:pt-20"
+            >
+                <div className="bg-zinc-900/70 border border-zinc-800 rounded-2xl p-6 sm:p-8">
+                    <p className="text-xs font-bold uppercase tracking-widest text-kage-amber mb-2">
+                        About Me
+                    </p>
+                    <h2 className="text-2xl font-extrabold text-white tracking-tight mb-3">
+                        Utah Born. Blue-Collar Built.
+                    </h2>
+                    <p className="text-sm text-zinc-300 leading-relaxed">
+                        Born and raised in Utah, I grew up around blue-collar
+                        guys who taught me early on what hard work looks like.
+                        After{" "}
+                        <span className="text-kage-amber font-semibold">
+                            5+ years in construction
+                        </span>{" "}
+                        doing framing, roofing, flooring demo, landscaping, and
+                        millwork, I started building websites for local
+                        tradesmen. One flat rate, built by someone who actually
+                        knows the jobsite.
+                    </p>
+                </div>
+            </section>
+
             {/* Contact Section */}
             <section
                 id="contact"
@@ -242,8 +296,8 @@ export default function App() {
                         Let&apos;s Talk About Your Project
                     </h2>
                     <p className="text-zinc-400 text-sm">
-                        Need a fast website for your crew or a custom tool for
-                        your shop? Drop a quick note below.
+                        Need a simple fast website for your business? Drop a
+                        quick note below.
                     </p>
                 </div>
 
@@ -294,13 +348,13 @@ export default function App() {
 
                     <div>
                         <label className="block text-xs font-bold uppercase text-zinc-400 mb-1.5">
-                            How Can We Help? *
+                            How Can I Help? *
                         </label>
                         <textarea
                             name="message"
                             rows="3"
                             required
-                            placeholder="Tell us a bit about what you're looking to build..."
+                            placeholder="Tell me a bit about what you're looking to build..."
                             className="w-full px-3.5 py-2.5 rounded-lg bg-zinc-950 border border-zinc-800 text-sm text-white focus:outline-none focus:border-kage-light"
                         />
                     </div>
@@ -310,7 +364,7 @@ export default function App() {
                         disabled={status === "sending"}
                         className="w-full py-3.5 px-6 rounded-xl bg-kage hover:bg-kage-hover border border-kage-light/40 text-white font-bold text-sm inline-flex items-center justify-center gap-2 transition cursor-pointer disabled:opacity-60"
                     >
-                        <Send className="w-4 h-4 text-blue-200" />
+                        <Send className="w-4 h-4 text-kage-tint" />
                         <span>
                             {status === "sending"
                                 ? "Sending..."
@@ -320,7 +374,7 @@ export default function App() {
 
                     {status === "success" && (
                         <p className="text-sm font-semibold text-kage-amber text-center">
-                            Message received—we&apos;ll follow up shortly.
+                            Message received—I&apos;ll follow up shortly.
                         </p>
                     )}
                     {status === "error" && (
