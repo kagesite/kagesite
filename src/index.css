@@ -1,11 +1,22 @@
 @import "tailwindcss";
 
-@theme {
+/* @theme {
   --color-kage: #0d4f3c;
   --color-kage-hover: #136b52;
   --color-kage-light: #229977;
   --color-kage-tint: #45b897;
   --color-kage-amber: #fbbf24;
+} */
+
+@theme {
+  /* Deep slate/charcoal gray (replaces forest green) */
+  --color-kage: #1e293b;        /* Deep slate button/card fill */
+  --color-kage-hover: #334155;  /* Slightly lighter slate on hover */
+  --color-kage-light: #94a3b8;  /* Muted cool gray for hero accent text & borders */
+  --color-kage-tint: #e2e8f0;   /* Crisp light gray for icons inside dark buttons */
+
+  /* Volt / high-vis green (replaces amber/yellow) */
+  --color-kage-amber: #ccff00;  /* Classic high-vis volt green (or #a3e635 for slightly softer lime) */
 }
 
 input:-webkit-autofill,

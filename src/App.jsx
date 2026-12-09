@@ -48,15 +48,19 @@ export default function App() {
                     >
                         <div className="w-9 h-9">
                             <img
-                                src="/solid.png"
+                                src="/VOLT_OL.png"
+                                // src="/LIGHT_GREY_SOLID.png"
                                 alt="Kagesite Logo"
-                                className="w-full h-full object-contain rounded-full p-0.5"
+                                className="w-full h-full"
                             />
                         </div>
-                        <span className="tracking-widest">
+                        {/* <span className="tracking-widest">
                             KAGE
                             <span className="text-kage-amber">SITE</span>
-                        </span>
+                        </span> */}
+                        <div className="w-36">
+                            <img src="/SPLIT_KAGESITE_W-V.png" alt="" className="w-full h-full " />
+                        </div>
                     </a>
 
                     <nav className="hidden sm:flex items-center gap-6 text-sm text-zinc-400">
@@ -64,7 +68,7 @@ export default function App() {
                             href="#services"
                             className="hover:text-kage-amber transition"
                         >
-                            What We Build
+                            What I Build
                         </a>
                         <a
                             href="#approach"
@@ -92,7 +96,7 @@ export default function App() {
 
             {/* Hero Section */}
             <section className="relative overflow-hidden border-b border-zinc-900">
-                <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(13,79,60,0.42),transparent_55%)]" />
+                <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(51,65,85,0.45),transparent_55%)]" />
                 <div
                     className="absolute inset-0 pointer-events-none opacity-35"
                     style={{
@@ -111,21 +115,24 @@ export default function App() {
                     <div className="max-w-2xl">
                         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-kage-amber/10 border border-kage-amber/30 text-kage-amber text-xs font-semibold mb-6">
                             <MapPin className="w-3.5 h-3.5" />
-                            <span>Based in Orem, UT • Serving Utah Trades</span>
+                            <span>
+                                Based in Orem, UT • Serving Utah Businesses
+                            </span>
                         </div>
 
                         <h1 className="text-4xl sm:text-5xl font-extrabold tracking-tight text-white leading-tight mb-5">
-                            Fast, No-Nonsense Websites Built for{" "}
+                            Simple, Clean Websites Built for{" "}
                             <span className="text-kage-light">
-                                Local Contractors.
+                                Local Businesses.
                             </span>
                         </h1>
 
                         <p className="text-lg text-zinc-300 leading-relaxed mb-8">
-                            We build clean, fast websites for local service
-                            businesses and trade crews. No monthly agency
-                            retainers, no long-term contracts, just a solid site
-                            that helps customers call you.
+                            I build simple, clean websites for local service
+                            businesses, from cleaning crews to trade
+                            contractors. No monthly agency retainers, no
+                            long-term contracts. Just a straightforward site that
+                            helps customers call you.
                         </p>
 
                         <div className="flex flex-col sm:flex-row gap-3.5">
@@ -140,7 +147,7 @@ export default function App() {
                                 href="#services"
                                 className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-zinc-900 hover:bg-zinc-800 text-zinc-200 border border-zinc-800 hover:border-kage-amber/40 font-semibold text-base transition"
                             >
-                                <span>See What We Build</span>
+                                <span>See What I Build</span>
                             </a>
                         </div>
                     </div>
@@ -157,7 +164,7 @@ export default function App() {
                         Capabilities
                     </p>
                     <h2 className="text-3xl font-extrabold text-white tracking-tight">
-                        Zero-Fluff Digital Tools for the Trades
+                        Zero-Fluff Websites for Local Service Businesses
                     </h2>
                 </div>
 
@@ -167,12 +174,12 @@ export default function App() {
                             <Globe className="w-5 h-5" />
                         </div>
                         <h3 className="text-lg font-bold text-white mb-2">
-                            Contractor Websites
+                            Custom Service Websites
                         </h3>
                         <p className="text-sm text-zinc-400 leading-relaxed">
                             Simple, clean, mobile-first sites showcasing your
-                            real project photos, Google reviews, and tap-to-call
-                            buttons. Built to load fast on any phone.
+                            work, Google reviews, and tap-to-call buttons, built
+                            so customers can reach you in seconds on any phone.
                         </p>
                     </div>
 
@@ -185,7 +192,7 @@ export default function App() {
                         </h3>
                         <p className="text-sm text-zinc-400 leading-relaxed">
                             Easy estimate forms and tap-to-call links that send
-                            homeowner inquiries straight to your email or phone
+                            customer inquiries straight to your email or phone
                             so you never miss a lead.
                         </p>
                     </div>
@@ -203,15 +210,15 @@ export default function App() {
                             Why Kagesite
                         </p>
                         <h2 className="text-3xl font-extrabold text-white tracking-tight mb-4">
-                            Built by Someone Who Knows Construction &amp; Code
+                            Built by Someone Who Knows Hard Work &amp; Code
                         </h2>
                         <p className="text-zinc-300 text-sm leading-relaxed">
-                            Most web agencies have never stepped foot on a
-                            jobsite. With{" "}
+                            Most web agencies have never worked a physical
+                            service job. With{" "}
                             <span className="text-kage-amber font-semibold">
                                 5+ years in construction
                             </span>
-                            , we know what hard work actually looks like—and we
+                            , I know what hard work actually looks like, and I
                             bring that same no-nonsense approach to your website
                             so customers can find you and call without the
                             headache.
@@ -239,8 +246,8 @@ export default function App() {
                         {[
                             "You own your domain name outright from day one",
                             "Flat-rate builds with zero mandatory agency retainers",
-                            "Built on modern, ultra-fast cloud infrastructure",
-                            "Local Orem, Utah developer—real human support",
+                            "Clean, dependable hosting with zero maintenance headaches",
+                            "Local Orem, Utah developer with real human support",
                         ].map((point, idx) => (
                             <div
                                 key={idx}
@@ -266,19 +273,18 @@ export default function App() {
                         About Me
                     </p>
                     <h2 className="text-2xl font-extrabold text-white tracking-tight mb-3">
-                        Utah Born. Blue-Collar Built.
+                        Utah Born. Hard-Work Built.
                     </h2>
                     <p className="text-sm text-zinc-300 leading-relaxed">
-                        Born and raised in Utah, I grew up around blue-collar
-                        guys who taught me early on what hard work looks like.
-                        After{" "}
+                        Born and raised in Utah, I grew up around people who
+                        taught me early on what hard work looks like. After{" "}
                         <span className="text-kage-amber font-semibold">
                             5+ years in construction
                         </span>{" "}
                         doing framing, roofing, flooring demo, landscaping, and
                         millwork, I started building websites for local
-                        tradesmen. One flat rate, built by someone who actually
-                        knows the jobsite.
+                        business owners. One flat rate, built by someone who
+                        actually respects hard work.
                     </p>
                 </div>
             </section>
@@ -296,7 +302,7 @@ export default function App() {
                         Let&apos;s Talk About Your Project
                     </h2>
                     <p className="text-zinc-400 text-sm">
-                        Need a simple fast website for your business? Drop a
+                        Need a simple, clean website for your business? Drop a
                         quick note below.
                     </p>
                 </div>
@@ -305,7 +311,13 @@ export default function App() {
                     onSubmit={handleSubmit}
                     className="bg-zinc-900/80 border border-zinc-800 rounded-2xl p-6 sm:p-8 space-y-4"
                 >
-                    <input type="checkbox" name="botcheck" className="hidden" />
+                    <input
+                        type="checkbox"
+                        name="botcheck"
+                        tabIndex={-1}
+                        autoComplete="off"
+                        className="hidden"
+                    />
 
                     <div className="grid sm:grid-cols-2 gap-4">
                         <div>
@@ -336,12 +348,12 @@ export default function App() {
 
                     <div>
                         <label className="block text-xs font-bold uppercase text-zinc-400 mb-1.5">
-                            Business / Trade
+                            Business / Industry
                         </label>
                         <input
                             type="text"
                             name="business"
-                            placeholder="e.g., Wasatch Concrete LLC"
+                            placeholder="e.g., Wasatch Cleaning Co."
                             className="w-full px-3.5 py-2.5 rounded-lg bg-zinc-950 border border-zinc-800 text-sm text-white focus:outline-none focus:border-kage-light"
                         />
                     </div>
@@ -362,7 +374,7 @@ export default function App() {
                     <button
                         type="submit"
                         disabled={status === "sending"}
-                        className="w-full py-3.5 px-6 rounded-xl bg-kage hover:bg-kage-hover border border-kage-light/40 text-white font-bold text-sm inline-flex items-center justify-center gap-2 transition cursor-pointer disabled:opacity-60"
+                        className="w-full py-3.5 px-6 rounded-xl bg-kage hover:bg-kage-hover border border-kage-light/40 text-white font-bold text-sm inline-flex items-center justify-center gap-2 transition cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
                     >
                         <Send className="w-4 h-4 text-kage-tint" />
                         <span>
@@ -374,7 +386,7 @@ export default function App() {
 
                     {status === "success" && (
                         <p className="text-sm font-semibold text-kage-amber text-center">
-                            Message received—I&apos;ll follow up shortly.
+                            Message received. I&apos;ll follow up shortly.
                         </p>
                     )}
                     {status === "error" && (
