@@ -16,7 +16,7 @@
   --color-kage-tint: #e2e8f0;   /* Crisp light gray for icons inside dark buttons */
 
   /* Volt / high-vis green (replaces amber/yellow) */
-  --color-kage-amber: #ccff00;  /* Classic high-vis volt green (or #a3e635 for slightly softer lime) */
+  --color-kage-volt: #ccff00;  /* Classic high-vis volt green (or #a3e635 for slightly softer lime) */
 }
 
 input:-webkit-autofill,
